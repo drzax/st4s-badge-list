@@ -110,6 +110,16 @@
     "ai": ""
   },
   {
+    "product_name": "AccountingPod",
+    "supplier_name": "ACCOUNTINGPOD LTD",
+    "supplier_website": "https://www.accountingpod.com/",
+    "version": "Paid",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
+    "product_recognised_countries": "AU, NZ",
+    "ai": "AI assessed excluding Speech task and AI Meeting task"
+  },
+  {
     "product_name": "Pathways for Schools",
     "supplier_name": "ACTIV8 TECHNOLOGIES PTY LTD",
     "supplier_website": "https://pathwayscloud.com",
@@ -120,12 +130,12 @@
     "ai": ""
   },
   {
-    "product_name": "SNA Toolbox",
-    "supplier_name": "SNA TOOLBOX PTY LTD",
-    "supplier_website": "https://www.snatoolbox.com",
-    "version": "Paid",
-    "framework": "2024.1",
-    "product_eligible_badge": "Assessed 2024",
+    "product_name": "Cool.org",
+    "supplier_name": "COOL AUSTRALIA LIMITED",
+    "supplier_website": "https://cool.org",
+    "version": "Free",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
     "product_recognised_countries": "AU, NZ",
     "ai": ""
   },
@@ -198,6 +208,16 @@
     "product_eligible_badge": "Assessed 2025",
     "product_recognised_countries": "AU, NZ",
     "ai": ""
+  },
+  {
+    "product_name": "Atlantis",
+    "supplier_name": "ATLANTIS TIMETABLING PTY LTD",
+    "supplier_website": "http://www.atlantis.education",
+    "version": "Paid",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
+    "product_recognised_countries": "AU, NZ",
+    "ai": "AI not assessed"
   },
   {
     "product_name": "Attekus",
@@ -330,6 +350,16 @@
     "ai": ""
   },
   {
+    "product_name": "ChildAware",
+    "supplier_name": "CHILDAWARE TECHNOLOGY OPERATIONS PTY LTD",
+    "supplier_website": "http://www.childaware.com",
+    "version": "Paid",
+    "framework": "2026.1",
+    "product_eligible_badge": "Assessed 2026",
+    "product_recognised_countries": "AU",
+    "ai": ""
+  },
+  {
     "product_name": "Musical Futures International",
     "supplier_name": "MUSICAL FUTURES INTERNATIONAL INC",
     "supplier_website": "http://musicalfuturesinternational.org",
@@ -420,6 +450,16 @@
     "ai": ""
   },
   {
+    "product_name": "Infiniti and LibPaths",
+    "supplier_name": "CONCORD AUSTRALIA PTY LTD",
+    "supplier_website": "http://www.concordinfiniti.com",
+    "version": "Paid",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
+    "product_recognised_countries": "AU, NZ",
+    "ai": ""
+  },
+  {
     "product_name": "Award Force",
     "supplier_name": "CREATIVE FORCE LTD",
     "supplier_website": "http://creativeforce.team",
@@ -430,12 +470,12 @@
     "ai": "AI not assessed"
   },
   {
-    "product_name": "Cyber Safety Educator Hub",
+    "product_name": "Cyber Safe Classroom ",
     "supplier_name": "CYBER SAFETY PROJECT PTY LTD",
-    "supplier_website": "http://www.cybersafetyproject.com.au",
+    "supplier_website": "https://cybersafetyproject.com/cyber-safe-curriculum/%20",
     "version": "Paid",
-    "framework": "2023.1",
-    "product_eligible_badge": "Assessed 2023",
+    "framework": "2026.1",
+    "product_eligible_badge": "Assessed 2026",
     "product_recognised_countries": "AU, NZ",
     "ai": ""
   },
@@ -580,6 +620,16 @@
     "ai": "AI assessed"
   },
   {
+    "product_name": "eVR Classroom ",
+    "supplier_name": "EDGEDVR CONSULTING PTY LTD",
+    "supplier_website": "https://www.edgedvr.com.au",
+    "version": "Paid",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
+    "product_recognised_countries": "AU, NZ",
+    "ai": "AI not assessed"
+  },
+  {
     "product_name": "Edsby",
     "supplier_name": "COREFOUR INC",
     "supplier_website": "https://www.edsby.com/",
@@ -604,8 +654,8 @@
     "supplier_name": "ENQUIRY TRACKER PTY LTD",
     "supplier_website": "https://enquirytracker.net/",
     "version": "Paid",
-    "framework": "2023.1",
-    "product_eligible_badge": "Assessed 2023",
+    "framework": "2026.1",
+    "product_eligible_badge": "Assessed 2026",
     "product_recognised_countries": "AU, NZ",
     "ai": ""
   },
@@ -850,16 +900,6 @@
     "ai": ""
   },
   {
-    "product_name": "Wingaru Kids",
-    "supplier_name": "WINGARU EDUCATION PTY LTD",
-    "supplier_website": "https://www.wingaru.com.au/wingaru-kids",
-    "version": "Paid",
-    "framework": "2024.1",
-    "product_eligible_badge": "Assessed 2024",
-    "product_recognised_countries": "AU",
-    "ai": ""
-  },
-  {
     "product_name": "The Language Market",
     "supplier_name": "IG3 EDUCATION LTD",
     "supplier_website": "http://www.ig3education.com.au",
@@ -930,6 +970,16 @@
     "ai": ""
   },
   {
+    "product_name": "ATARNotes+",
+    "supplier_name": "INSTUDENT PUBLISHING PTY LTD",
+    "supplier_website": "https://plus.atarnotes.com",
+    "version": "Paid",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
+    "product_recognised_countries": "AU",
+    "ai": "AI assessed"
+  },
+  {
     "product_name": "IRIS Connect",
     "supplier_name": "IRIS CONNECT (NZ) LIMITED",
     "supplier_website": "https://www.irisconnect.co.nz/",
@@ -943,7 +993,7 @@
     "product_name": "ITC Thinkdrive",
     "supplier_name": "ITC PUBLICATIONS PTY LTD",
     "supplier_website": "https://itcthinkdrive.com.au/",
-    "version": "Paid",
+    "version": "Paidu2013 v 3",
     "framework": "2024.1",
     "product_eligible_badge": "Assessed 2024",
     "product_recognised_countries": "AU, NZ",
@@ -960,13 +1010,13 @@
     "ai": ""
   },
   {
-    "product_name": "ACER Online Assessment and Reporting Platform (OARS)",
-    "supplier_name": "AUSTRALIAN COUNCIL FOR EDUCATION RESEARCH LIMITED",
-    "supplier_website": "http://www.acer.org",
-    "version": "Paid",
-    "framework": "2023.1",
-    "product_eligible_badge": "Assessed 2023",
-    "product_recognised_countries": "AU",
+    "product_name": "Alto Guru",
+    "supplier_name": "ALTO GURU PTY LTD",
+    "supplier_website": "http://alto.guru",
+    "version": "Free",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
+    "product_recognised_countries": "AU, NZ",
     "ai": ""
   },
   {
@@ -1008,26 +1058,6 @@
     "product_eligible_badge": "Assessed 2024",
     "product_recognised_countries": "AU, NZ",
     "ai": "AI assessed"
-  },
-  {
-    "product_name": "Grok Academy",
-    "supplier_name": "KIK INNOVATION LTD",
-    "supplier_website": "https://grokacademy.org/",
-    "version": "Free",
-    "framework": "2024.1",
-    "product_eligible_badge": "Assessed 2024",
-    "product_recognised_countries": "AU, NZ",
-    "ai": ""
-  },
-  {
-    "product_name": "VRTY",
-    "supplier_name": "VRTY PTY LTD",
-    "supplier_website": "https://vrty.io",
-    "version": "Paid",
-    "framework": "2023.1",
-    "product_eligible_badge": "Assessed 2023",
-    "product_recognised_countries": "AU, NZ",
-    "ai": ""
   },
   {
     "product_name": "Studentnet Cloudwork",
@@ -1120,6 +1150,16 @@
     "ai": ""
   },
   {
+    "product_name": "uEducateUs",
+    "supplier_name": "LINKED SUCCESS PTY LTD",
+    "supplier_website": "https://ueducateus.com.au/",
+    "version": "Paid",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
+    "product_recognised_countries": "AU, NZ",
+    "ai": ""
+  },
+  {
     "product_name": "BECOME Education",
     "supplier_name": "BECOME LIFE DESIGN PTY LTD",
     "supplier_website": "http://www.become.education",
@@ -1170,6 +1210,26 @@
     "ai": "AI assessed"
   },
   {
+    "product_name": "SafetyNest",
+    "supplier_name": "SAFETYNEST LTD",
+    "supplier_website": "http://safetynest.co.nz",
+    "version": "Paid",
+    "framework": "2026.1",
+    "product_eligible_badge": "Assessed 2026",
+    "product_recognised_countries": "NZ",
+    "ai": ""
+  },
+  {
+    "product_name": "Mark My Words",
+    "supplier_name": "MARK MY WORDS AUSTRALIA PTY LTD",
+    "supplier_website": "https://markmywords.au/",
+    "version": "Paid",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
+    "product_recognised_countries": "AU, NZ",
+    "ai": "AI assessed"
+  },
+  {
     "product_name": "Inform and Empower",
     "supplier_name": "INFORM & EMPOWER PTY LTD",
     "supplier_website": "https://www.informandempower.com.au/",
@@ -1193,19 +1253,9 @@
     "product_name": "Maths Pathway",
     "supplier_name": "MATHS PATHWAY PTY LTD",
     "supplier_website": "https://mathspathway.com/",
-    "version": "Paid",
+    "version": "Paid u2013 v 15.0.3",
     "framework": "2025.1",
     "product_eligible_badge": "Assessed 2025",
-    "product_recognised_countries": "AU, NZ",
-    "ai": ""
-  },
-  {
-    "product_name": "Instructive",
-    "supplier_name": "MATHS PATHWAY PTY LTD",
-    "supplier_website": "https://mathspathway.com/",
-    "version": "Paid",
-    "framework": "2024.1",
-    "product_eligible_badge": "Assessed 2024",
     "product_recognised_countries": "AU, NZ",
     "ai": ""
   },
@@ -1620,16 +1670,6 @@
     "ai": ""
   },
   {
-    "product_name": "Clarify-ed",
-    "supplier_name": "VERSO LEARNING PTY LTD",
-    "supplier_website": "http://versolearning.com",
-    "version": "Paid",
-    "framework": "2024.1",
-    "product_eligible_badge": "Assessed 2024",
-    "product_recognised_countries": "AU, NZ",
-    "ai": "AI assessed"
-  },
-  {
     "product_name": "SCIS Data",
     "supplier_name": "EDUCATION SERVICES AUSTRALIA LIMITED",
     "supplier_website": "https://www.esa.edu.au/",
@@ -1730,6 +1770,16 @@
     "ai": "AI assessed"
   },
   {
+    "product_name": "Seesaw",
+    "supplier_name": "SEESAW LEARNING INC.",
+    "supplier_website": "https://seesaw.com/",
+    "version": "Paid",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
+    "product_recognised_countries": "AU, NZ",
+    "ai": "AI assessed"
+  },
+  {
     "product_name": "Xuno Suite",
     "supplier_name": "SEMAPHORE CONSULTING PTY LTD",
     "supplier_website": "http://xuno.com.au",
@@ -1824,8 +1874,8 @@
     "supplier_name": "THE LEARNING STAIRCASE LTD",
     "supplier_website": "https://www.stepsweb.com",
     "version": "Paid",
-    "framework": "2023.1",
-    "product_eligible_badge": "Assessed 2023",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
     "product_recognised_countries": "AU, NZ",
     "ai": ""
   },
@@ -2060,6 +2110,16 @@
     "ai": ""
   },
   {
+    "product_name": "Twinkl",
+    "supplier_name": "TWINKL LTD",
+    "supplier_website": "https://www.twinkl.com.au",
+    "version": "Paid",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
+    "product_recognised_countries": "AU, NZ",
+    "ai": "AI not assessed"
+  },
+  {
     "product_name": "School Interviews",
     "supplier_name": "VIRTUAL INDUSTRIES GROUP",
     "supplier_website": "http://www.schoolinterviews.com.au",
@@ -2083,16 +2143,6 @@
     "product_name": "Vivi",
     "supplier_name": "VIVI INTERNATIONAL PTY LTD",
     "supplier_website": "http://www.vivi.io",
-    "version": "Paid",
-    "framework": "2023.1",
-    "product_eligible_badge": "Assessed 2023",
-    "product_recognised_countries": "AU, NZ",
-    "ai": ""
-  },
-  {
-    "product_name": "LeaveLens",
-    "supplier_name": "VMAN SOFTWARE",
-    "supplier_website": "https://vman.com.au",
     "version": "Paid",
     "framework": "2023.1",
     "product_eligible_badge": "Assessed 2023",
@@ -2148,5 +2198,25 @@
     "product_eligible_badge": "Assessed 2024",
     "product_recognised_countries": "AU, NZ",
     "ai": "AI assessed"
+  },
+  {
+    "product_name": "Wushka ",
+    "supplier_name": "WUSHKA LITERACY PTY LTD",
+    "supplier_website": "http://www.wushka.com.au",
+    "version": "Paid",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
+    "product_recognised_countries": "AU, NZ",
+    "ai": ""
+  },
+  {
+    "product_name": "Xcursion Planner",
+    "supplier_name": "XCURSION PTY LTD",
+    "supplier_website": "http://www.xcursionplanner.com",
+    "version": "Paid",
+    "framework": "2026.1",
+    "product_eligible_badge": "Assessed 2026",
+    "product_recognised_countries": "AU, NZ",
+    "ai": ""
   }
 ]
