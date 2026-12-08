@@ -8,9 +8,9 @@
   },
   "author": "",
   "license": "ISC",
-  "type":"module",
+  "type": "module",
   "dependencies": {
-    "@playwright/browser-chromium": "^1.50.1",
-    "playwright": "^1.50.1"
+    "@playwright/browser-chromium": "^1.65.2",
+    "playwright": "^1.65.2"
   }
 }
