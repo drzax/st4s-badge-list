@@ -13,9 +13,9 @@
     "product_name": "Mathletics",
     "supplier_name": "3P LEARNING LIMITED",
     "supplier_website": "http://www.3plearning.com",
-    "version": "Paid",
-    "framework": "2023.1",
-    "product_eligible_badge": "Assessed 2023",
+    "version": "Paid (school plans B2B)",
+    "framework": "2026.1",
+    "product_eligible_badge": "Assessed 2026",
     "product_recognised_countries": "AU, NZ",
     "ai": ""
   },
@@ -24,18 +24,18 @@
     "supplier_name": "3P LEARNING LIMITED",
     "supplier_website": "http://www.3plearning.com",
     "version": "Paid",
-    "framework": "2023.1",
-    "product_eligible_badge": "Assessed 2023",
-    "product_recognised_countries": "AU",
+    "framework": "2026.1",
+    "product_eligible_badge": "Assessed 2026",
+    "product_recognised_countries": "AU, NZ",
     "ai": ""
   },
   {
     "product_name": "Reading Eggspress",
     "supplier_name": "3P LEARNING LIMITED",
     "supplier_website": "http://www.3plearning.com",
-    "version": "Paid",
-    "framework": "2023.1",
-    "product_eligible_badge": "Assessed 2023",
+    "version": "Paid (school plans (B2B)",
+    "framework": "2026.1",
+    "product_eligible_badge": "Assessed 2026",
     "product_recognised_countries": "AU, NZ",
     "ai": ""
   },
@@ -53,9 +53,9 @@
     "product_name": "Reading Eggs",
     "supplier_name": "3P LEARNING LIMITED",
     "supplier_website": "http://www.3plearning.com",
-    "version": "Paid",
-    "framework": "2023.1",
-    "product_eligible_badge": "Assessed 2023",
+    "version": "Paid (school plans (B2B)",
+    "framework": "2026.1",
+    "product_eligible_badge": "Assessed 2026",
     "product_recognised_countries": "AU, NZ",
     "ai": ""
   },
@@ -63,9 +63,9 @@
     "product_name": "Mathseeds",
     "supplier_name": "3P LEARNING LIMITED",
     "supplier_website": "http://www.3plearning.com",
-    "version": "Paid",
-    "framework": "2023.1",
-    "product_eligible_badge": "Assessed 2023",
+    "version": "Paid (school plans (B2B)",
+    "framework": "2026.1",
+    "product_eligible_badge": "Assessed 2026",
     "product_recognised_countries": "AU, NZ",
     "ai": ""
   },
@@ -123,6 +123,16 @@
     "product_name": "Pathways for Schools",
     "supplier_name": "ACTIV8 TECHNOLOGIES PTY LTD",
     "supplier_website": "https://pathwayscloud.com",
+    "version": "Paid",
+    "framework": "2024.1",
+    "product_eligible_badge": "Assessed 2024",
+    "product_recognised_countries": "AU, NZ",
+    "ai": ""
+  },
+  {
+    "product_name": "SNA Toolbox",
+    "supplier_name": "SNA TOOLBOX PTY LTD",
+    "supplier_website": "https://www.snatoolbox.com",
     "version": "Paid",
     "framework": "2024.1",
     "product_eligible_badge": "Assessed 2024",
@@ -898,6 +908,16 @@
     "product_eligible_badge": "Assessed 2024",
     "product_recognised_countries": "AU, NZ",
     "ai": ""
+  },
+  {
+    "product_name": "Career Tools",
+    "supplier_name": "SOLUTIONEERS PTY LTD",
+    "supplier_website": "https://careertools.com.au/",
+    "version": "Paid",
+    "framework": "2024.1",
+    "product_eligible_badge": "Assessed 2024",
+    "product_recognised_countries": "AU",
+    "ai": "AI assessed"
   },
   {
     "product_name": "The Language Market",
@@ -1697,6 +1717,16 @@
     "framework": "2025.1",
     "product_eligible_badge": "Assessed 2025",
     "product_recognised_countries": "AU",
+    "ai": ""
+  },
+  {
+    "product_name": "Get into STEM",
+    "supplier_name": "EDUCATION SERVICES AUSTRALIA LIMITED",
+    "supplier_website": "https://www.esa.edu.au/",
+    "version": "Free",
+    "framework": "2026.1",
+    "product_eligible_badge": "Assessed 2026",
+    "product_recognised_countries": "AU, NZ",
     "ai": ""
   },
   {
