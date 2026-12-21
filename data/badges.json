@@ -1550,6 +1550,16 @@
     "ai": ""
   },
   {
+    "product_name": "Playbk Sports",
+    "supplier_name": "PLAYBK SPORTSTECH",
+    "supplier_website": "https://playbksports.com/",
+    "version": "Paid",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
+    "product_recognised_countries": "AU, NZ",
+    "ai": ""
+  },
+  {
     "product_name": "Alumnly",
     "supplier_name": "ALUMNLY PTY LTD",
     "supplier_website": "https://www.alumnly.com/",
@@ -1847,6 +1857,16 @@
     "framework": "2024.1",
     "product_eligible_badge": "Assessed 2024",
     "product_recognised_countries": "AU, NZ",
+    "ai": ""
+  },
+  {
+    "product_name": "SIMON Schools",
+    "supplier_name": "DIOCESE OF BALLARAT CATHOLIC EDUCATION LIMITED",
+    "supplier_website": "https://www.simonschools.net",
+    "version": "Paid",
+    "framework": "2025.1",
+    "product_eligible_badge": "Assessed 2025",
+    "product_recognised_countries": "AU",
     "ai": ""
   },
   {
